@@ -263,13 +263,14 @@ deactivate
 
 | Dataset | Model | Accuracy | F1-Score | ROC-AUC |
 |---------|-------|----------|----------|---------|
-| PIMA | Random Forest | ~0.78 | 0.72 | 0.85 |
-| Heart Disease | Gradient Boosting | ~0.85 | 0.82 | 0.91 |
+| PIMA | Logistic Regression | 0.8209 | 0.6667 | 0.8923 |
+| Heart Disease | Logistic Regression | 0.8409 | 0.8000 | 0.8653 |
 
 ### Feature Engineering Impact
 - **PIMA:** 8 → 11 features (added: Age_Group, Glucose_Insulin_Ratio, interaction term)
 - **Heart:** 13 → 16 features (added: age_group, chol_bp_ratio, heart_rate_indicator)
 - **PCA Result:** Both datasets compress to 5-6 components for 95% variance retention
+- **Notebook 4 ROC/PR:** PIMA ROC-AUC 0.8577, AP 0.7620; Heart ROC-AUC 0.9222, AP 0.9184
 
 ### Fairness Findings
 - **Demographic Parity Difference (PIMA):** ~0.08 (acceptable, < 0.1)
